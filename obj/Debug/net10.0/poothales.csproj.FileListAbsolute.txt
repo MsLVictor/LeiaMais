@@ -1,0 +1,14 @@
+C:\repositórios-victor\pooThales\poothales\bin\Debug\net10.0\poothales.exe
+C:\repositórios-victor\pooThales\poothales\bin\Debug\net10.0\poothales.deps.json
+C:\repositórios-victor\pooThales\poothales\bin\Debug\net10.0\poothales.runtimeconfig.json
+C:\repositórios-victor\pooThales\poothales\bin\Debug\net10.0\poothales.dll
+C:\repositórios-victor\pooThales\poothales\bin\Debug\net10.0\poothales.pdb
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.GeneratedMSBuildEditorConfig.editorconfig
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.AssemblyInfoInputs.cache
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.AssemblyInfo.cs
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.csproj.CoreCompileInputs.cache
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.dll
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\refint\poothales.dll
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.pdb
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.genruntimeconfig.cache
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\ref\poothales.dll
