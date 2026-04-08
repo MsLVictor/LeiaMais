@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("poothales")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd598272bb1aa271c8e012096701f0c060dda718")]
 [assembly: System.Reflection.AssemblyProductAttribute("poothales")]
 [assembly: System.Reflection.AssemblyTitleAttribute("poothales")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

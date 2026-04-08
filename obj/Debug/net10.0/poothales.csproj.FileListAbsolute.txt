@@ -12,3 +12,4 @@ C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\refint\poothales.d
 C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.pdb
 C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.genruntimeconfig.cache
 C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\ref\poothales.dll
+C:\repositórios-victor\pooThales\poothales\obj\Debug\net10.0\poothales.sourcelink.json

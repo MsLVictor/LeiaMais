@@ -1,16 +1,25 @@
+
 using poothales.Models;
 
 namespace poothales.Repositories;
 
 public class LivroRepository
 {
-    private readonly List<Livro> _lista = [];
+    private readonly List<Livro> ListaDeLivros = new List<Livro>();
 
-    public void AdicionarLivro(Livro livro) => _lista.Add(livro);
+    public string CadastrarLivro(Livro livro)
+    {
+        ListaDeLivros.Add(livro);
+        return "Livro adicionado com sucesso!";
+    }
 
-    public List<Livro> ListarLivros() => _lista.ToList();
+    public Livro ExibirLivroPorId(int id)
+    {
+        var livro = ListaDeLivros.FirstOrDefault(l => l.Id == id);
 
-    public Livro BuscarPorId(int id) => _lista.FirstOrDefault(l => l.Id == id);
-    
-    public bool RemoverLivro(Livro livro) => _lista.Remove(livro);
+        if(livro == null)
+            return null;
+        
+            return livro;
+    }
 }
